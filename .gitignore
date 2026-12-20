@@ -1,0 +1,7 @@
+# Executáveis gerados pelo gcc
+*.out
+*.o
+book/**/ex[0-9]*
+!book/**/*.c
+test/prova[0-9]*
+!test/*.c
